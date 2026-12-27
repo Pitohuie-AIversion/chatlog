@@ -27,5 +27,21 @@ go.work.sum
 # syncthing files
 .stfolder
 
-chatlog.exe# Added by goreleaser init:
+chatlog.exe
+# Added by goreleaser init:
 dist/
+
+# Keep local chat data, database journals and private settings out of commits.
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite*-wal
+*.sqlite*-shm
+.env.*
+!.env.example
+!.env.sample
+*.local.yaml
+*.local.yml
